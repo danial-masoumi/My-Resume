@@ -31,7 +31,7 @@
       class="w-[100%] h-[60px] flex items-center justify-center bg-header-color sticky top-0 z-999"
     >
     <!-- start language botton -->
-     <button id="language2" class="ml-[20px] w-[50px] h-[50px]  flex items-center justify-center bg-language-botton text-white-text rounded-[10px] font-bold">FA</button>
+     <button data-lang="fa" id="language2" class="language-btn ml-[20px] w-[50px] h-[50px]  flex cursor-pointer items-center justify-center bg-language-botton text-white-text rounded-[10px] font-bold">EN</button>
     <!-- end language botton -->
       <!-- start menue -->
       <menu
@@ -48,7 +48,7 @@
         <div
           class="h-[100%] font-english-bold-text flex items-center flex-col justify-center group font-normal-text hover:font-semi-bold-text text-header-text hover:text-header-text-hover relative transition-all duration-100 ease-linear"
         >
-          <a href="#" class="">About me</a>
+          <a href="./english_about_me.html" class="">About me</a>
           <div
             class="bg-header-text-hover w-[90%] rounded-[9999px] h-[0px] mt-[0px] group-hover:h-[3px] group-hover:mt-[4px] transition-all duration-100 ease-linear"
           ></div>
@@ -56,7 +56,7 @@
         <div
           class="h-[100%] font-english-bold-text flex items-center flex-col justify-center group font-normal-text hover:font-semi-bold-text text-header-text hover:text-header-text-hover relative transition-all duration-100 ease-linear"
         >
-          <a href="#" class="">Certificates</a>
+          <a href="./english_certificate.html" class="">Certificates</a>
           <div
             class="bg-header-text-hover w-[90%] rounded-[9999px] h-[0px] mt-[0px] group-hover:h-[3px] group-hover:mt-[4px] transition-all duration-100 ease-linear"
           ></div>
@@ -64,7 +64,7 @@
         <div
           class="h-[100%] font-english-bold-text flex items-center flex-col justify-center group font-normal-text hover:font-semi-bold-text text-header-text hover:text-header-text-hover relative transition-all duration-100 ease-linear"
         >
-          <a href="#" class="">Call with me</a>
+          <a href="./english_call_with_me.html" class="">Call with me</a>
           <div
             class="bg-header-text-hover w-[90%] rounded-[9999px] h-[0px] mt-[0px] group-hover:h-[3px] group-hover:mt-[4px] transition-all duration-100 ease-linear"
           ></div>
@@ -85,15 +85,28 @@
     <main id="content" class="max-w-[1366px] w-[100%] p-[10px] bg-main-color">
       <!-- start internal div -->
       <div
-        class="p-[10px] bg-normal-background-color w-100% rounded-[20px] border-line-color border-[1px]"
+        class="p-[10px] bg-normal-background-color w-full rounded-[20px] border-line-color border-[1px]"
       >
         <!-- start my image and  my name box -->
         <div
           class="w-[100%] bg-normal-background-color h-[130px] border-b-line-color border-b-[1px] flex items-center justify-between flex-row-reverse"
         >
           <!-- start my image -->
-          <div class="w-[110px] h-[110px] bg-black rounded-2xl overflow-hidden"><img class="w-[110px] h-[110px] bg-black rounded-2xl" src="./src/assets/images/my_photo/Formal Portrait on Black Background.png" alt="my photo"></div>
-          <!-- end my image -->
+<svg viewBox="0 0 110 110" class="w-[110px] h-[110px]">
+  <defs>
+    <clipPath id="photoClip">
+      <rect width="110" height="110" rx="16" />
+    </clipPath>
+  </defs>
+
+  <image
+    href="./src/assets/images/my_photo/Formal Portrait on Black Background.png"
+    width="110"
+    height="110"
+    preserveAspectRatio="xMidYMid slice"
+    clip-path="url(#photoClip)"
+  />
+</svg>          <!-- end my image -->
           <!-- start my name box -->
           <div class="h-[90px] flex flex-col">
             <h1 class="text-white-text font-bold text-[25px]">
@@ -177,7 +190,7 @@
           <!-- end my social media -->
            <!-- start my skills -->
             <div class="relative z-998 w-full mt-[100px] h-[2px] bg-gradient-to-r from-normal-background-color via-line-color to-normal-background-color">
-              <div class="bg-normal-background-color font-english-bold-text text-white-text text-[30px] absolute left-[calc(50%_-_90.9px)] bottom-[calc(50%_-_16px)]">My <span class="text-secondary-color">Skill</span></div>
+              <div class="bg-normal-background-color font-english-bold-text text-white-text text-[30px] absolute left-[calc(50%_-_90.9px)] bottom-[calc(50%_-_16px)]">My <span class="text-secondary-color">Skills</span></div>
             </div>
            <!-- end  my skills -->
             <!-- start circle of my skill -->
